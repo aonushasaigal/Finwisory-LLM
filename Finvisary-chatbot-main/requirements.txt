@@ -1,0 +1,7 @@
+flask
+flask-cors
+pymongo
+transformers
+torch
+faiss-cpu  # or faiss-gpu if using GPU builds
+python-dotenv
